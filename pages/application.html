@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create your ZABA account.">
+    <title>Create Account - ZABA</title>
+    <link rel="icon" href="../favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>ZABA</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+        </nav>  
+    </header>    
+
+    <main>
+        <h2>Create Your Account</h2>
+        <form action="/submit" method="POST">
+            
+            <fieldset>
+                <legend>Personal Details</legend>
+                <p>
+                    <label for="fullName">Enter Full Name:</label><br>
+                    <input type="text" id="fullName" name="name" minlength="3" maxlength="50" required>
+                </p>
+                <p>
+                    <label for="email">Enter Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="tel">Enter Phone Number:</label><br>
+                    <input type="tel" id="tel" name="phone" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Preferences</legend>
+                <p>
+                    <label for="network">Select Preferred Network:</label><br>
+                    <select id="network" name="network">
+                        <option value="mtn">MTN</option>
+                        <option value="glo">Glo</option>
+                        <option value="airtel">Airtel</option>
+                        <option value="9mobile">9mobile</option>
+                    </select>
+                </p>
+                
+                <p>Account Type:</p>
+                <input type="radio" id="personal" name="acctype" value="personal" required>
+                <label for="personal">Personal</label>
+                <input type="radio" id="business" name="acctype" value="business">
+                <label for="business">Business</label>
+            </fieldset>
+
+            <p>
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">Agree to the terms and conditions</label>
+            </p>
+
+            <button type="submit">Sign Up</button>
+        </form>
+    </main>
+</body>
+</html>

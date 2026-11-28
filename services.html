@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our available data plans and airtime offers.">
+    <title>Services - ZABA</title>
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>ZABA</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>  
+    </header>     
+
+    <main>
+        <section>
+            <h2>Data Plans</h2>
+            
+            <h3>MTN</h3>
+            <table>
+                <caption>MTN Data Plans</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">CG/SME</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Validity</th>
+                        <th scope="col">Purchase</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">200 MB</th>
+                        <td>SME</td>
+                        <td>50</td>
+                        <td>15 days</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">500 MB</th>
+                        <td>SME</td>
+                        <td>200</td>
+                        <td>15 days</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <th scope="row">1 GB</th>
+                        <td>CG</td>
+                        <td>500</td>
+                        <td>30 days</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5">More plans coming soon...</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <h3>Glo</h3>
+            <table>
+                <caption>Glo Data Plans</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Quantity</th>
+                        <th scope="col">CG/SME</th>
+                        <th scope="col">Price</th>
+                        <th scope="col">Validity</th>
+                        <th scope="col">Purchase</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">500 MB</th>
+                        <td>SME</td>
+                        <td>200</td>
+                        <td>15 days</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="5">More plans coming soon...</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+      
+        <section>
+            <h2>Airtime Offers</h2>
+            <div>
+                <h3>MTN</h3>
+                <p>4.8% Discount</p>
+                <form action="/airtime" method="POST">
+                    <label for="mtn-amount">Enter Amount (₦):</label>
+                    <input type="number" id="mtn-amount" name="amount" placeholder="e.g. 1000">
+                    <button type="submit">Buy</button>        
+                </form>
+            </div>
+
+            <div>
+                <h3>Glo</h3>
+                <p>6.6% Discount</p>
+                <form action="/airtime" method="POST">
+                    <label for="glo-amount">Enter Amount (₦):</label>
+                    <input type="number" id="glo-amount" name="amount" placeholder="e.g. 1000">
+                    <button type="submit">Buy</button>            
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
